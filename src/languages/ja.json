@@ -39,7 +39,7 @@
   "error.cant.find": "見つかりません \"{searchStr}\"",
   "error.nothing.found": " \"{path}\"内容は存在しません",
   "error.network": "ネットワークエラーが発生しました。接続を確認するか、ブラウザコンソールでメッセージを確認してください。",
-  "error.unknown": "申し訳ございませんがが、予想できぬエラーが発生しました... ",
+  "error.unknown": "申し訳ございませんが、予期せぬエラーが発生しました... ",
   "error.occurred": "エラーが発生しています: ",
   "error.insecure-network": "このhorizonアドレスは安全ではありません!",
   "error.insecure-network.uri": "このhorizonアドレス \"{uri}\" は安全ではありません!",
