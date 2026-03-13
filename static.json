@@ -1,4 +1,4 @@
-{
+Blagojmit@gmail.com {
   "root": "build/",
   "routes": {
     "/**": "index.html"
